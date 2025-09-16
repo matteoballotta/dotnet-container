@@ -1,0 +1,9 @@
+services:
+  dotnet:
+    container_name: dotnet
+    image: dotnet-ubuntu
+    ports:
+      - "5176:5176"
+    build:
+      context: ./
+      dockerfile: Dockerfile
